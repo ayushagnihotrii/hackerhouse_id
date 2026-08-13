@@ -28,7 +28,7 @@ export default function IDCardGenerator({ imageSrc, onBack }: IDCardGeneratorPro
   const cardContainerRef = useRef<HTMLDivElement>(null);
 
   const [mode, setMode] = useState<TemplateMode>('id-card');
-  const [theme, setTheme] = useState<TemplateTheme>('emerald');
+  const [theme, setTheme] = useState<string>('emerald');
   const [selectedStickers, setSelectedStickers] = useState<string[]>(['🌴 GOA VIBES']);
 
   const [name, setName] = useState('');
