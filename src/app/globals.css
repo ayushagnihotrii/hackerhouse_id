@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hh-green: #0B3D2E;
+  --color-hh-darkgreen: #072A1F;
+  --color-hh-lightgreen: #135240;
+  --color-hh-yellow: #F5C518;
+  --color-hh-pink: #F0186B;
+  --color-hh-cream: #FFF7ED;
+  --color-hh-muted: #A3C9BC;
+
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-space-grotesk);
+  --font-serif: var(--font-bodoni);
+}
+
+@layer base {
+  body {
+    background-color: #0B3D2E;
+    color: #F4EFE6;
+    overflow-x: hidden;
+  }
+}
+
+.paper-texture {
+  background-color: #0B3D2E;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.025'/%3E%3C/svg%3E");
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: 200%;
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+
