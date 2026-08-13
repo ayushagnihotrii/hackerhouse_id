@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { RefreshCw, Sparkles, Volume2, VolumeX } from 'lucide-react';
-import { renderToCanvas, TemplateMode, TemplateTheme } from '@/lib/canvasRenderer';
+import { renderToCanvas, TemplateMode } from '@/lib/canvasRenderer';
 import { getRandomTitle } from '@/lib/builderTitles';
 import ShareButton from './ShareButton';
 import { sound } from '@/lib/soundEffects';
@@ -28,7 +28,7 @@ export default function IDCardGenerator({ imageSrc, onBack }: IDCardGeneratorPro
   const cardContainerRef = useRef<HTMLDivElement>(null);
 
   const [mode, setMode] = useState<TemplateMode>('id-card');
-  const [theme, setTheme] = useState<TemplateTheme>('emerald');
+  const [theme, setTheme] = useState<string>('emerald');
   const [selectedStickers, setSelectedStickers] = useState<string[]>(['🌴 GOA VIBES']);
 
   const [name, setName] = useState('');
