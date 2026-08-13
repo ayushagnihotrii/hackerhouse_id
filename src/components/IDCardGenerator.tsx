@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { RefreshCw, Sparkles, Volume2, VolumeX } from 'lucide-react';
-import { renderToCanvas, TemplateMode, TemplateTheme } from '@/lib/canvasRenderer';
+import { renderToCanvas, TemplateMode } from '@/lib/canvasRenderer';
 import { getRandomTitle } from '@/lib/builderTitles';
 import ShareButton from './ShareButton';
 import { sound } from '@/lib/soundEffects';

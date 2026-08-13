@@ -113,7 +113,7 @@ export default function GoaBeachIllustration() {
         />
 
         {/* ══ OCEAN – 3 animated wave layers ══ */}
-        <motion.div style={{ y: waveY }} className="absolute z-20 w-full" style={{ bottom: '22%' }}>
+        <motion.div style={{ y: waveY, bottom: '22%' }} className="absolute z-20 w-full">
           {/* Deep water */}
           <div
             style={{
